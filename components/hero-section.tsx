@@ -254,11 +254,10 @@ export function HeroSection() {
               {/* Try the tour button (restored) */}
               <Button
                 size="lg"
-                variant="outline"
-                className="text-[var(--color-baltic-sea-300)] hover:text-[var(--color-baltic-sea-100)]"
+                className="bg-red-500 text-white hover:bg-red-600 font-semibold px-6 attention-cta attention-blink"
                 onClick={() => (window as any).Supademo?.open('cmly49lef0mwr1435k4ugy2yc')}
               >
-                Try the tour
+                Feel the AI Agent
               </Button>
             </div>
           </div>
