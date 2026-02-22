@@ -62,7 +62,9 @@ export function Header() {
               Pricing
             </a>
             <a
-              href="#"
+              href="https://docs.datatawk.com/docs/datatawk"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-4 py-1.5 text-sm text-[var(--color-baltic-sea-400)] hover:text-[var(--color-baltic-sea-100)] transition-colors"
             >
               Docs

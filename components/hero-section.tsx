@@ -229,12 +229,8 @@ export function HeroSection() {
                 Start Analyzing
                 <ArrowRight className="ml-2 h-4 w-4" weight="bold" />
               </Button>
-              <Button
-                variant="ghost"
-                size="lg"
-                className="text-[var(--color-baltic-sea-300)] hover:text-[var(--color-baltic-sea-100)] hover:bg-[var(--color-baltic-sea-900)]"
-              >
-                View documentation
+              <Button asChild variant="ghost" size="lg" className="text-[var(--color-baltic-sea-300)] hover:text-[var(--color-baltic-sea-100)] hover:bg-[var(--color-baltic-sea-900)]">
+                <a href="https://docs.datatawk.com/docs/datatawk" target="_blank" rel="noopener noreferrer">View documentation</a>
               </Button>
             </div>
           </div>
