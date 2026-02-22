@@ -251,7 +251,15 @@ export function HeroSection() {
               <Button asChild variant="ghost" size="lg" className="text-[var(--color-baltic-sea-300)] hover:text-[var(--color-baltic-sea-100)] hover:bg-[var(--color-baltic-sea-900)]">
                 <a href="https://docs.datatawk.com/docs/datatawk" target="_blank" rel="noopener noreferrer">View documentation</a>
               </Button>
-              {/* (Supademo embed moved below hero for full-width display) */}
+              {/* Try the tour button (restored) */}
+              <Button
+                size="lg"
+                variant="outline"
+                className="text-[var(--color-baltic-sea-300)] hover:text-[var(--color-baltic-sea-100)]"
+                onClick={() => (window as any).Supademo?.open('cmly49lef0mwr1435k4ugy2yc')}
+              >
+                Try the tour
+              </Button>
             </div>
           </div>
 
