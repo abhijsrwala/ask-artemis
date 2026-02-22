@@ -176,6 +176,24 @@ export function HeroSection() {
     }
   }, [])
 
+  // Inject Supademo embed script client-side when hero mounts
+  useEffect(() => {
+    const id = 'supademo-script'
+    // avoid inserting twice
+    if (document.getElementById(id)) return
+
+    const s = document.createElement('script') as HTMLScriptElement
+    s.id = id
+    s.src = 'https://script.supademo.com/supademo.js'
+    s.async = true
+    document.body.appendChild(s)
+
+    return () => {
+      const existing = document.getElementById(id)
+      if (existing && existing.parentNode) existing.parentNode.removeChild(existing)
+    }
+  }, [])
+
   return (
     <section className="relative min-h-screen pb-12 overflow-hidden">
       <div className="absolute inset-0 -top-20 -left-20 -right-20 overflow-hidden">
@@ -198,6 +216,7 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-transparent to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-r from-background via-transparent to-background" />
       </div>
+      {/* Supademo embed removed from here and inserted into app/page.tsx so it renders after the hero */}
 
       <div className="relative mx-auto max-w-[1400px] px-2.5 sm:px-6 lg:px-12">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-12 lg:gap-20">
@@ -232,6 +251,7 @@ export function HeroSection() {
               <Button asChild variant="ghost" size="lg" className="text-[var(--color-baltic-sea-300)] hover:text-[var(--color-baltic-sea-100)] hover:bg-[var(--color-baltic-sea-900)]">
                 <a href="https://docs.datatawk.com/docs/datatawk" target="_blank" rel="noopener noreferrer">View documentation</a>
               </Button>
+              {/* (Supademo embed moved below hero for full-width display) */}
             </div>
           </div>
 
