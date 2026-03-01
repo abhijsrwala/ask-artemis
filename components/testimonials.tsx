@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react"
 const TESTIMONIALS_ROW_1 = [
   {
     quote:
-      "We migrated 47 agents from our custom Kubernetes setup to Anchor in a weekend. Cold starts went from 8 seconds to under 50ms.",
+      "We migrated 47 agents from our custom Kubernetes setup to Artemis in a weekend. Cold starts went from 8 seconds to under 50ms.",
     author: "Sarah Chen",
     role: "Platform Lead",
     company: "Nexus AI",
@@ -21,7 +21,7 @@ const TESTIMONIALS_ROW_1 = [
   },
   {
     quote:
-      "Anchor lets us focus on agent logic instead of infrastructure. Our deployment time went from hours to seconds.",
+      "Artemis lets us focus on agent logic instead of infrastructure. Our deployment time went from hours to seconds.",
     author: "Priya Sharma",
     role: "Engineering Manager",
     company: "DataFlow",
@@ -35,7 +35,7 @@ const TESTIMONIALS_ROW_1 = [
     avatar: "JL",
   },
   {
-    quote: "We went from managing 12 different services to one Anchor config file. Incredible developer experience.",
+    quote: "We went from managing 12 different services to one Artemis config file. Incredible developer experience.",
     author: "Elena Rodriguez",
     role: "Staff Engineer",
     company: "ScaleAI",
@@ -45,7 +45,7 @@ const TESTIMONIALS_ROW_1 = [
 
 const TESTIMONIALS_ROW_2 = [
   {
-    quote: "Our agents handle 10x more requests with Anchor's intelligent caching. Performance is unreal.",
+    quote: "Our agents handle 10x more requests with Artemis's intelligent caching. Performance is unreal.",
     author: "David Park",
     role: "VP Engineering",
     company: "Synth Labs",
@@ -59,7 +59,7 @@ const TESTIMONIALS_ROW_2 = [
     avatar: "AP",
   },
   {
-    quote: "Anchor's GPU acceleration cut our inference costs by 60%. The ROI was immediate.",
+    quote: "Artemis's GPU acceleration cut our inference costs by 60%. The ROI was immediate.",
     author: "Michael Torres",
     role: "ML Platform Lead",
     company: "DeepMind Labs",
@@ -73,7 +73,7 @@ const TESTIMONIALS_ROW_2 = [
     avatar: "RK",
   },
   {
-    quote: "From prototype to production in minutes, not months. Anchor changed how we build.",
+    quote: "From prototype to production in minutes, not months. Artemis changed how we build.",
     author: "Tom Anderson",
     role: "CEO",
     company: "BuildFast",

@@ -8,9 +8,9 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "DataTawk | AI Analysts for Autonomous BI",
+  title: "Artemis | AI Analysts for Autonomous BI",
   description:
-    "Deploy and scale AI agents effortlessly with Anchor. Container infrastructure built for autonomous systems.",
+    "Deploy and scale AI agents effortlessly with Artemis.",
   generator: "v0.app",
   icons: {
     icon: [

@@ -35,7 +35,7 @@ export function Header() {
                 ${scrolled ? "max-w-0 opacity-0" : "max-w-[100px] opacity-100"}
               `}
             >
-              DataTawk
+              Artemis
             </span>
           </div>
 

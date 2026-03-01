@@ -11,7 +11,7 @@ export function Footer() {
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--color-baltic-sea-800)]">
                 <Cube weight="fill" className="h-5 w-5 text-[var(--color-baltic-sea-400)]" />
               </div>
-              <span className="text-xl font-semibold text-[var(--color-baltic-sea-300)]">DataTawk</span>
+              <span className="text-xl font-semibold text-[var(--color-baltic-sea-300)]">Artemis</span>
             </div>
             <p className="mt-4 text-sm text-[var(--color-baltic-sea-500)]">
               AI Agents for autonomous BI.
@@ -160,7 +160,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-[var(--color-baltic-sea-900)] flex flex-col sm:flex-row items-center justify-between gap-4">
-          <span className="text-xs text-[var(--color-baltic-sea-600)]">© 2025 DataTawk. All rights reserved.</span>
+          <span className="text-xs text-[var(--color-baltic-sea-600)]">© 2025 Artemis. All rights reserved.</span>
           <div className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[var(--color-keppel-400)] animate-pulse" />
             <span className="text-xs text-[var(--color-baltic-sea-500)]">All systems operational</span>

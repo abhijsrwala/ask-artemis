@@ -79,7 +79,7 @@ export function Comparison() {
             Comparison
           </span>
           <h2 className="mt-3 text-3xl font-bold text-[var(--color-baltic-sea-100)] md:text-4xl text-balance">
-            Why teams choose DataTawk
+            Why teams choose Artemis
           </h2>
         </div>
 
@@ -96,7 +96,7 @@ export function Comparison() {
                   <th className="text-left p-4 lg:p-6 text-sm font-medium text-[var(--color-baltic-sea-400)]">
                     Feature
                   </th>
-                  <th className="p-4 lg:p-6 text-sm font-semibold text-[var(--color-keppel-400)]">DataTawk</th>
+                  <th className="p-4 lg:p-6 text-sm font-semibold text-[var(--color-keppel-400)]">Artemis</th>
                   <th className="p-4 lg:p-6 text-sm font-medium text-[var(--color-baltic-sea-400)]">PowerBI</th>
                   <th className="p-4 lg:p-6 text-sm font-medium text-[var(--color-baltic-sea-400)]">Tableau</th>
                 </tr>
