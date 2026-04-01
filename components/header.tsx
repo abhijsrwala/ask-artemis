@@ -80,7 +80,7 @@ export function Header() {
           {/* Actions - hide Deploy button when scrolled */}
           <div className="flex items-center gap-4">
             <a
-              href="#"
+              href="http://52.150.23.0/sign-in"
               className={`
                 hidden text-sm text-[var(--color-baltic-sea-400)] hover:text-[var(--color-baltic-sea-100)] transition-all duration-500 md:block
                 ${scrolled ? "opacity-0 pointer-events-none" : "opacity-100"}
